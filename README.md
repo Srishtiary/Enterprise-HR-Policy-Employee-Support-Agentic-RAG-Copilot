@@ -65,7 +65,7 @@ Observe + Improve
 
 ## 3. Simple Architecture
 
-![System architecture](docs/architecture.png)
+![System architecture](docs/architecture_updated.png)
 
 ```text
 Employee / HR User
