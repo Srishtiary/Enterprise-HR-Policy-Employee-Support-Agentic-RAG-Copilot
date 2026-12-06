@@ -14,7 +14,7 @@ folders = [
     "tests",
 ]
 
-//Files to create
+# Files to create
 
 files = [
     "app/main.py",
