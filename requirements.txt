@@ -19,7 +19,7 @@ langchain-text-splitters==1.2.0
 pinecone
 
 # LLM
-openai==3.64.0
+langchain-google-genai
 
 # Document Processing
 pypdf==7.2.0
