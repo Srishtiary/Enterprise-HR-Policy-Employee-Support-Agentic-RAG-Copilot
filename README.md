@@ -64,7 +64,7 @@ Observe + Improve
 
 ## 3. Simple Architecture
 
-![System architecture](docs/architecture_updated.png)
+![System architecture](docs/architecture_postgresql.png)
 
 ```text
 Employee / HR User
