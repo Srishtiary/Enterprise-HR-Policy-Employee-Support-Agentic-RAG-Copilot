@@ -131,7 +131,7 @@ Generate from KB   [4] Tavily Web Search
 | External search | Tavily | Fallback when company HR KB is insufficient |
 | API | FastAPI | Backend and REST endpoints |
 | Frontend | HTML/CSS/JavaScript | Employee-facing interface |
-| Audit | SQLite | Decision-path logging |
+| Audit | PostgreSQL | Decision-path logging |
 | Packaging | Docker | Reproducible deployment |
 
 ## 6. Project Structure
